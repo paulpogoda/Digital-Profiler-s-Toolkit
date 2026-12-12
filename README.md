@@ -39,7 +39,7 @@
 ### UI
 - [OSINT Industries](https://app.osint.industries). The best UI available at the moment, for free for investigators and police
 - [OnChain Industries](https://www.onchain.industries). Became a part of OSINT Industries in 2025
-- [User Search AI](https://usersearch.ai). Free is not bad. $19 monthly subscription
+- [UserSearch](https://usersearch.com/). Username, email and phone searches with integrated premium OSINT data. Some username searches need no account; full access requires an account and premium data is paid.
 - [WhatsMyName](https://whatsmyname.app). UI includes 2 CSE. 403 with some VPNs (unveil or use Tor in this case)
 - [Epieos](https://epieos.com). From free to 1 euro for a full-access request
 - [Intelligence-X](https://intelx.io/tools). From free to $20,000/year
